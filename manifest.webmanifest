@@ -1,0 +1,39 @@
+{
+ "name": "Car Race-Multiplayer",
+ "short_name": "Car Race",
+ "id": "./index.html",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "fullscreen",
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ],
+ "orientation": "landscape",
+ "background_color": "#05070c",
+ "theme_color": "#05070c",
+ "categories": [
+  "games"
+ ],
+ "description": "3D multiplayer car racing with 10 cars and 20 maps.",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
