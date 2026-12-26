@@ -30,6 +30,10 @@ jobs:
           sed -i 's#<style name="AppTheme.NoActionBar"[^>]*>#&<item name="android:windowFullscreen">true</item>#' $R/res/values/styles.xml
           rm -rf $R/res/mipmap-anydpi-v26
           for d in $R/res/mipmap-*; do cp icon-512.png $d/ic_launcher.png; cp icon-512.png $d/ic_launcher_round.png; done
+      - name: Fixed signing key
+        run: |
+          mkdir -p ~/.android
+          cp debug.keystore ~/.android/debug.keystore
       - name: Build
         run: |
           cd android
